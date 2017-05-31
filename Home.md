@@ -1,1 +1,1 @@
-Welcome to the lab02-lab02-1412503-1412520-1412595 wiki!
+# Tất cả các bảng hoặc chính sách đều được tạo bằng tài khoản quản trị viên!!
