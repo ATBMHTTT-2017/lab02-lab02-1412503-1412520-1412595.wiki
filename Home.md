@@ -1,1 +1,1 @@
-# Tất cả các bảng hoặc chính sách đều được tạo bằng tài khoản quản trị viên!!
+# Tất cả các bảng đều thuộc schema quản trị viên!!
